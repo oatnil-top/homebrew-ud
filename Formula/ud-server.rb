@@ -15,23 +15,23 @@ class UdServer < Formula
   # npm users run identical bytes. It unpacks to package/, which brew steps into.
   on_macos do
     on_arm do
-      url "https://registry.npmjs.org/@oatnil/ud-server-darwin-arm64/-/ud-server-darwin-arm64-0.201.0.tgz"
-      sha256 "f14fd7e61b5fcff12cf4cfa913e7ed04c2a5820a7f53dfab25c12c96efe680fd"
+      url "https://registry.npmjs.org/@oatnil/ud-server-darwin-arm64/-/ud-server-darwin-arm64-0.202.0.tgz"
+      sha256 "736815bb07b8522eb5c5b9834e115162f614ff68a2f4cb49be4eb03448ac1436"
     end
     on_intel do
-      url "https://registry.npmjs.org/@oatnil/ud-server-darwin-x64/-/ud-server-darwin-x64-0.201.0.tgz"
-      sha256 "b3733bbd533cd563839bdd4122afa1e04b900588a8913d7b6279a2d639974679"
+      url "https://registry.npmjs.org/@oatnil/ud-server-darwin-x64/-/ud-server-darwin-x64-0.202.0.tgz"
+      sha256 "b93fb132b081665b7babd39ebad372ef8cc0005cdada969effc85da990922ea4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://registry.npmjs.org/@oatnil/ud-server-linux-arm64/-/ud-server-linux-arm64-0.201.0.tgz"
-      sha256 "ce9b67e5d3cf4be7058b52ca15e74284e11df3a1d4bbc4df8ffe0763c6390355"
+      url "https://registry.npmjs.org/@oatnil/ud-server-linux-arm64/-/ud-server-linux-arm64-0.202.0.tgz"
+      sha256 "a0664ccf9dc5cc415b0734bddd1792d44b10bb594e4359beab456a9994b3ac68"
     end
     on_intel do
-      url "https://registry.npmjs.org/@oatnil/ud-server-linux-x64/-/ud-server-linux-x64-0.201.0.tgz"
-      sha256 "bc9330cabacb9fd46837b0ceefc4dd5c4a4e5ccf8b1f96104e46463359c4c501"
+      url "https://registry.npmjs.org/@oatnil/ud-server-linux-x64/-/ud-server-linux-x64-0.202.0.tgz"
+      sha256 "e65b5e319b16b1e10719f04a426b1cdc2ff0b8d6f7c131ed7deebf9552db1d5f"
     end
   end
 
