@@ -6,9 +6,9 @@
 cask "undercontrol" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.205.0"
-  sha256 arm:   "528c86e6894b39d4f334d8206eb397ae5d463f3eb2faafdc61ffc09b62c2b5fd",
-         intel: "a986dd13e03d2e29f7b7896b7d66a37f8ede2b95650ccddeab903d2aee0b8046"
+  version "0.206.0"
+  sha256 arm:   "767db5d3a71772609e4e7e52e6f3ccd180633bf85620786d2c055fc08305b53a",
+         intel: "64e4bbc0262cdc4057680a6fe8b5fb44e5bf12fe4722ff4f0f30fb23c9e7a64b"
 
   url "https://dl.udctl.com/releases/#{version}/undercontrol-desktop-#{version}-#{arch}.dmg"
   name "UnDercontrol"
