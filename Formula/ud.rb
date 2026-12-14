@@ -8,7 +8,7 @@
 class Ud < Formula
   desc "Self-hostable workspace for tasks, notes and expenses with a kubectl-style CLI"
   homepage "https://udctl.com/docs/cli/"
-  version "0.206.0"
+  version "0.207.0"
   license :cannot_represent
 
   # url/sha256 only in the platform blocks, and ONE class-level def install.
@@ -17,23 +17,23 @@ class Ud < Formula
   # The filename the archive unpacks to is derivable, so derive it.
   on_macos do
     on_arm do
-      url "https://dl.udctl.com/cli/releases/0.206.0/ud_0.206.0_darwin_arm64.tar.gz"
-      sha256 "a93fa4824d06571fc3319c2d2e775e2ac401d0acc303ba85dcafd481a21ee863"
+      url "https://dl.udctl.com/cli/releases/0.207.0/ud_0.207.0_darwin_arm64.tar.gz"
+      sha256 "0d45407ae25137167580d995dc363bef8de603f8ab9bb4ded0227f5b00f4f202"
     end
     on_intel do
-      url "https://dl.udctl.com/cli/releases/0.206.0/ud_0.206.0_darwin_amd64.tar.gz"
-      sha256 "3c2f3eebd8d552c9392970a4cd656ebc4b0ba15498d8288b7c1207811ef0a4d2"
+      url "https://dl.udctl.com/cli/releases/0.207.0/ud_0.207.0_darwin_amd64.tar.gz"
+      sha256 "4c124337d9d6608bdcf8b9dfa2d231f7e965b8e8295a5b108fe04d4e9a2c51b1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://dl.udctl.com/cli/releases/0.206.0/ud_0.206.0_linux_arm64.tar.gz"
-      sha256 "39b80ff32ebea823703f5e342351d5e4e3526c0aed2d325d289036d31e86fbb8"
+      url "https://dl.udctl.com/cli/releases/0.207.0/ud_0.207.0_linux_arm64.tar.gz"
+      sha256 "631e34aaea0fb3e9086c8bb5dcb1d1fe0b90f73a526775b7c4997d5ab938f0a0"
     end
     on_intel do
-      url "https://dl.udctl.com/cli/releases/0.206.0/ud_0.206.0_linux_amd64.tar.gz"
-      sha256 "61fd3a8ee859b45c335d1c319490b45c8fe041cefe630d3fffda5d8d828bc26b"
+      url "https://dl.udctl.com/cli/releases/0.207.0/ud_0.207.0_linux_amd64.tar.gz"
+      sha256 "da10991594cb152d60e98174b7d1c2f7738997b7cc385a958b61547b88c064b3"
     end
   end
 
